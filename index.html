@@ -1,0 +1,1249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linos E' Security | Premium Security Solutions</title>
+    <meta name="description" content="Linos E' Security offers advanced solar-powered security systems, biometric access control, and surveillance solutions for homes, businesses, and institutions across Nigeria.">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%236A4E23'/><text x='50%' y='50%' font-size='60' text-anchor='middle' alignment-baseline='middle' font-family='Arial' fill='%23DAA520'>L</text></svg>">
+    
+    <style>
+        :root {
+            --gold: #DAA520;
+            --brown: #6A4E23;
+            --black: #000000;
+            --white: #FFFFFF;
+            --light-brown: #8B7355;
+            --dark-gold: #B8860B;
+            --light-gold: #F0E68C;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Merriweather', serif;
+            color: var(--black);
+            line-height: 1.6;
+            background-color: var(--white);
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--black);
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background-color: var(--black);
+            color: var(--white);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            display: flex;
+            flex-direction: column;
+            line-height: 1;
+        }
+        
+        .logo-top {
+            font-size: 2.2rem;
+            letter-spacing: 1px;
+            color: var(--white);
+        }
+        
+        .logo-bottom {
+            font-size: 1.4rem;
+            color: var(--gold);
+            margin-top: -5px;
+            letter-spacing: 0.5px;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 25px;
+        }
+        
+        nav ul li a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+            font-family: 'Montserrat', sans-serif;
+            padding: 8px 12px;
+            border-radius: 4px;
+        }
+        
+        nav ul li a:hover, nav ul li a.active {
+            color: var(--gold);
+            background-color: rgba(218, 165, 32, 0.1);
+        }
+        
+        .mobile-menu {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--white);
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1560264280-88b68371db39?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: var(--white);
+            padding: 120px 0;
+            text-align: center;
+            position: relative;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: var(--gold);
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            margin: 0 auto 40px;
+            font-family: 'Merriweather', serif;
+            max-width: 700px;
+            line-height: 1.8;
+        }
+        
+        .btn-hero {
+            display: inline-block;
+            background-color: var(--white);
+            color: var(--black);
+            padding: 15px 35px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 700;
+            font-family: 'Montserrat', sans-serif;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 1.1rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .btn-hero:hover {
+            background-color: var(--gold);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        /* Search Section */
+        .search-section {
+            background-color: var(--white);
+            padding: 60px 20px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            margin-top: -50px;
+            position: relative;
+            z-index: 10;
+            border: 1px solid #eaeaea;
+        }
+        
+        .search-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .search-box {
+            position: relative;
+            margin-bottom: 20px;
+        }
+        
+        .search-input {
+            width: 100%;
+            padding: 18px 25px;
+            font-size: 1.1rem;
+            border: 2px solid #e2e8f0;
+            border-radius: 50px;
+            outline: none;
+            transition: all 0.3s;
+            font-family: 'Merriweather', serif;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+        
+        .search-input:focus {
+            border-color: var(--gold);
+            box-shadow: 0 0 0 3px rgba(218, 165, 32, 0.2);
+        }
+        
+        .search-btn {
+            position: absolute;
+            right: 5px;
+            top: 5px;
+            background: var(--gold);
+            color: var(--black);
+            border: none;
+            padding: 12px 25px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            font-family: 'Montserrat', sans-serif;
+            transition: background 0.3s;
+        }
+        
+        .search-btn:hover {
+            background: var(--dark-gold);
+        }
+        
+        .search-suggestions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+            justify-content: center;
+        }
+        
+        .suggestion-tag {
+            background: #f5f5f5;
+            padding: 10px 18px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-family: 'Merriweather', serif;
+        }
+        
+        .suggestion-tag:hover {
+            background: var(--gold);
+            color: var(--black);
+        }
+        
+        .search-results {
+            margin-top: 40px;
+            display: none;
+        }
+        
+        .results-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        
+        .filter-options {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .filter-select {
+            padding: 10px 15px;
+            border: 1px solid #e2e8f0;
+            border-radius: 4px;
+            background: white;
+            cursor: pointer;
+            font-family: 'Merriweather', serif;
+        }
+        
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        
+        .product-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 1px solid #eaeaea;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .product-image {
+            height: 200px;
+            background-color: var(--brown);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-weight: 600;
+            font-size: 3.5rem;
+        }
+        
+        .product-info {
+            padding: 25px;
+        }
+        
+        .product-category {
+            font-size: 0.8rem;
+            color: var(--gold);
+            font-weight: 600;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            font-family: 'Montserrat', sans-serif;
+            letter-spacing: 1px;
+        }
+        
+        .product-title {
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+            font-family: 'Montserrat', sans-serif;
+            color: var(--brown);
+        }
+        
+        .product-features {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+        
+        .product-features li {
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            font-family: 'Merriweather', serif;
+        }
+        
+        .product-features li:before {
+            content: "✓";
+            color: var(--gold);
+            margin-right: 10px;
+            font-weight: bold;
+        }
+        
+        .product-price {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--brown);
+            margin-bottom: 20px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .product-actions {
+            display: flex;
+            gap: 12px;
+        }
+        
+        .btn {
+            padding: 12px 20px;
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            flex: 1;
+            font-family: 'Montserrat', sans-serif;
+            border: none;
+        }
+        
+        .btn-primary {
+            background: var(--gold);
+            color: var(--black);
+        }
+        
+        .btn-primary:hover {
+            background: var(--dark-gold);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            color: var(--brown);
+            border: 2px solid var(--brown);
+        }
+        
+        .btn-outline:hover {
+            background: rgba(106, 78, 35, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        /* Categories Section */
+        .categories {
+            padding: 100px 0;
+            background: var(--brown);
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--white);
+            margin-bottom: 20px;
+        }
+        
+        .section-title p {
+            max-width: 700px;
+            margin: 0 auto;
+            color: rgba(255, 255, 255, 0.8);
+            font-family: 'Merriweather', serif;
+            font-size: 1.1rem;
+        }
+        
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 35px;
+        }
+        
+        .category-card {
+            background: var(--white);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s;
+        }
+        
+        .category-card:hover {
+            transform: translateY(-12px);
+        }
+        
+        .category-icon {
+            height: 150px;
+            background: var(--gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--black);
+            font-size: 3.5rem;
+        }
+        
+        .category-content {
+            padding: 30px;
+        }
+        
+        .category-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: var(--brown);
+        }
+        
+        .category-content ul {
+            list-style: none;
+            margin-bottom: 25px;
+        }
+        
+        .category-content ul li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            font-family: 'Merriweather', serif;
+        }
+        
+        .category-content ul li:before {
+            content: "•";
+            color: var(--gold);
+            margin-right: 10px;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        /* SEO Content Section */
+        .seo-content {
+            padding: 100px 0;
+            background: white;
+        }
+        
+        .seo-content h2 {
+            font-size: 2.5rem;
+            color: var(--brown);
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        
+        .seo-columns {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 50px;
+            margin-bottom: 60px;
+        }
+        
+        .seo-column h3 {
+            font-size: 1.5rem;
+            color: var(--brown);
+            margin-bottom: 25px;
+            padding-bottom: 12px;
+            border-bottom: 3px solid var(--gold);
+        }
+        
+        .seo-column p {
+            margin-bottom: 20px;
+            font-family: 'Merriweather', serif;
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+        
+        .seo-column ul {
+            list-style: none;
+        }
+        
+        .seo-column ul li {
+            margin-bottom: 15px;
+            padding-left: 25px;
+            position: relative;
+            font-family: 'Merriweather', serif;
+            font-size: 1.05rem;
+        }
+        
+        .seo-column ul li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .faq-section {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+        
+        .faq-section h3 {
+            color: var(--brown);
+            margin-bottom: 30px;
+            text-align: center;
+            font-size: 2rem;
+        }
+        
+        .faq-item {
+            margin-bottom: 25px;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+        }
+        
+        .faq-question {
+            padding: 20px 25px;
+            background: #f7fafc;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-family: 'Montserrat', sans-serif;
+            color: var(--brown);
+            font-size: 1.1rem;
+        }
+        
+        .faq-answer {
+            padding: 0 25px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.4s ease;
+            font-family: 'Merriweather', serif;
+            line-height: 1.7;
+        }
+        
+        .faq-answer.active {
+            padding: 25px;
+            max-height: 500px;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--brown);
+            color: var(--white);
+            padding: 80px 0 40px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 50px;
+            margin-bottom: 50px;
+        }
+        
+        .footer-column h3 {
+            font-size: 1.4rem;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 12px;
+            color: var(--white);
+        }
+        
+        .footer-column h3:after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 3px;
+            background: var(--gold);
+        }
+        
+        .footer-column p, .footer-column ul li, .footer-column ul li a {
+            color: rgba(255, 255, 255, 0.8);
+            font-family: 'Merriweather', serif;
+            line-height: 1.8;
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 15px;
+        }
+        
+        .footer-column ul li a {
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-column ul li a:hover {
+            color: var(--gold);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.95rem;
+            font-family: 'Merriweather', serif;
+        }
+        
+        /* Security Icons */
+        .security-icon {
+            display: inline-block;
+            width: 60px;
+            height: 60px;
+            background-color: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+            color: var(--black);
+        }
+        
+        /* WhatsApp Icon Styling */
+        .whatsapp-link {
+            display: inline-flex;
+            align-items: center;
+            text-decoration: none;
+            color: rgba(255, 255, 255, 0.8);
+            transition: all 0.3s;
+        }
+        
+        .whatsapp-link:hover {
+            color: var(--gold);
+        }
+        
+        .whatsapp-icon {
+            color: #25D366;
+            margin-right: 10px;
+            font-size: 1.2rem;
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 1024px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero p {
+                font-size: 1.2rem;
+            }
+            
+            .categories-grid, .seo-columns, .results-grid {
+                gap: 25px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            nav ul {
+                margin-top: 20px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            nav ul li {
+                margin: 0 10px 10px;
+            }
+            
+            .hero {
+                padding: 100px 0;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .search-section {
+                margin-top: -30px;
+                padding: 40px 20px;
+            }
+            
+            .results-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .filter-options {
+                margin-top: 15px;
+            }
+            
+            .product-actions {
+                flex-direction: column;
+            }
+            
+            .categories, .seo-content {
+                padding: 70px 0;
+            }
+            
+            .section-title h2, .seo-content h2 {
+                font-size: 2rem;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .mobile-menu {
+                display: block;
+            }
+            
+            nav {
+                display: none;
+                width: 100%;
+                margin-top: 20px;
+            }
+            
+            nav.active {
+                display: block;
+            }
+            
+            nav ul {
+                flex-direction: column;
+            }
+            
+            nav ul li {
+                margin: 0 0 15px;
+            }
+            
+            .hero {
+                padding: 80px 0;
+            }
+            
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .btn-hero {
+                padding: 12px 25px;
+                font-size: 1rem;
+            }
+            
+            .categories-grid, .seo-columns, .results-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .logo {
+                font-size: 1.5rem;
+            }
+            
+            .logo-top {
+                font-size: 1.8rem;
+            }
+            
+            .logo-bottom {
+                font-size: 1.2rem;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-container">
+                    <div class="logo">
+                        <div class="logo-top">LINOS</div>
+                        <div class="logo-bottom">E'SECURITY</div>
+                    </div>
+                </div>
+                <div class="mobile-menu">☰</div>
+                <nav>
+                    <ul>
+                        <li><a href="#" class="active">Home</a></li>
+                        <li><a href="#">Solar Security</a></li>
+                        <li><a href="#">Biometric Access</a></li>
+                        <li><a href="#">Surveillance</a></li>
+                        <li><a href="#">Business Security</a></li>
+                        <li><a href="https://docs.google.com/forms/d/1BjPM5z65iDtQPmaTFWWbRn3kfxwcf_0pFfp4XagA3YU/edit" class="btn-hero">Solar Calculator</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Premium Security Solutions</h1>
+                <p>Protect what matters most with Nigeria's leading security provider. Advanced solar-powered systems, biometric access control, and 24/7 surveillance technologies.</p>
+                <a href="https://docs.google.com/forms/d/1BjPM5z65iDtQPmaTFWWbRn3kfxwcf_0pFfp4XagA3YU/edit" class="btn-hero">Solar Calculator</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="container">
+        <div class="search-section">
+            <div class="search-container">
+                <div class="search-box">
+                    <input type="text" class="search-input" placeholder="Search for security solutions...">
+                    <button class="search-btn">Search</button>
+                </div>
+                <div class="search-suggestions">
+                    <div class="suggestion-tag">solar security systems</div>
+                    <div class="suggestion-tag">biometric access control</div>
+                    <div class="suggestion-tag">CCTV cameras</div>
+                    <div class="suggestion-tag">smart home security</div>
+                    <div class="suggestion-tag">business security</div>
+                </div>
+                
+                <div class="search-results">
+                    <div class="results-header">
+                        <h3>Search Results for "<span id="query-text">solar security</span>"</h3>
+                        <div class="filter-options">
+                            <select class="filter-select">
+                                <option>All Categories</option>
+                                <option>Smart Home Security</option>
+                                <option>Business Security</option>
+                                <option>Solar-Powered Systems</option>
+                                <option>Institutional Security</option>
+                            </select>
+                            <select class="filter-select">
+                                <option>Sort by Relevance</option>
+                                <option>Price: Low to High</option>
+                                <option>Price: High to Low</option>
+                                <option>Customer Ratings</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="results-grid">
+                        <!-- Product cards will be dynamically generated here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Premium Security Solutions</h2>
+                <p>Explore our comprehensive range of advanced security products designed for maximum protection and peace of mind.</p>
+            </div>
+            
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="category-content">
+                        <h3>Smart Home Security</h3>
+                        <ul>
+                            <li>Wireless cameras</li>
+                            <li>Smart locks</li>
+                            <li>Video doorbells</li>
+                            <li>Remote monitoring</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline">Explore Products</a>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-fingerprint"></i>
+                    </div>
+                    <div class="category-content">
+                        <h3>Business Security</h3>
+                        <ul>
+                            <li>Biometric access control</li>
+                            <li>RFID systems</li>
+                            <li>Surveillance cameras</li>
+                            <li>Access management</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline">Explore Products</a>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-solar-panel"></i>
+                    </div>
+                    <div class="category-content">
+                        <h3>Solar-Powered Systems</h3>
+                        <ul>
+                            <li>Solar CCTV systems</li>
+                            <li>Solar-powered alarms</li>
+                            <li>Solar inverters</li>
+                            <li>Energy-efficient solutions</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline">Explore Products</a>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div class="category-content">
+                        <h3>Institutional Security</h3>
+                        <ul>
+                            <li>Body scanners</li>
+                            <li>Full-body turnstiles</li>
+                            <li>Advanced perimeter security</li>
+                            <li>Crowd management</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline">Explore Products</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEO Content Section -->
+    <section class="seo-content">
+        <div class="container">
+            <h2>Nigeria's Premium Security Provider</h2>
+            
+            <div class="seo-columns">
+                <div class="seo-column">
+                    <div class="security-icon">
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <h3>Solar-Powered Security Excellence</h3>
+                    <p>Linos E' Security offers premium solar-powered security solutions engineered for the Nigerian environment. Our gold-standard solar CCTV systems provide uninterrupted surveillance, making them the ideal choice for residential, commercial, and institutional applications.</p>
+                    <ul>
+                        <li>24/7 solar-powered surveillance</li>
+                        <li>Premium energy-efficient security</li>
+                        <li>Advanced remote monitoring</li>
+                        <li>Weather-resistant premium designs</li>
+                        <li>Cost-effective security for Nigeria</li>
+                    </ul>
+                </div>
+                
+                <div class="seo-column">
+                    <div class="security-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h3>Biometric Access Control Systems</h3>
+                    <p>Secure your premises with our premium biometric access control systems. Utilizing advanced fingerprint and facial recognition technology, we provide elite access management solutions for businesses, government institutions, and luxury residential complexes.</p>
+                    <ul>
+                        <li>Advanced fingerprint and facial recognition</li>
+                        <li>Multi-user access management</li>
+                        <li>Detailed access logs and reporting</li>
+                        <li>Integration with existing security systems</li>
+                        <li>Professional installation and support</li>
+                    </ul>
+                </div>
+                
+                <div class="seo-column">
+                    <div class="security-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Surveillance & Monitoring Solutions</h3>
+                    <p>From high-definition CCTV cameras to advanced remote monitoring platforms, Linos E' Security provides comprehensive surveillance solutions for all security needs. Our premium systems are designed to deter crime, monitor activities, and provide evidence when needed.</p>
+                    <ul>
+                        <li>HD CCTV camera systems</li>
+                        <li>Remote monitoring applications</li>
+                        <li>Night vision capabilities</li>
+                        <li>Motion detection alerts</li>
+                        <li>Professional installation services</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="faq-section">
+                <h3>Frequently Asked Questions</h3>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        What makes your security systems premium?
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Our security systems feature premium components, advanced technology, and professional installation. We use gold-standard materials and the latest security innovations to ensure maximum protection and reliability for our clients.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        How does biometric access control improve security?
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Biometric access control uses unique physical characteristics like fingerprints or facial features to verify identity, making it nearly impossible to duplicate or share access credentials. This significantly enhances security compared to traditional key or card-based systems.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Do you provide installation services across Nigeria?
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes, we provide professional installation and maintenance services across major cities in Nigeria including Lagos, Abuja, Port Harcourt, Kano, and Ibadan. We also offer remote support for all our security systems.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Linos E' Security</h3>
+                    <p>Premium security solutions for homes, businesses, and institutions across Nigeria and beyond.</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Security Solutions</h3>
+                    <ul>
+                        <li><a href="#">Solar-Powered Security Systems</a></li>
+                        <li><a href="#">Biometric Access Control</a></li>
+                        <li><a href="#">CCTV Surveillance Cameras</a></li>
+                        <li><a href="#">Smart Home Security</a></li>
+                        <li><a href="#">Business Security Solutions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> Email: info@linosesecurity.com.ng</li>
+                        <li><a href="https://wa.link/kq3nns" class="whatsapp-link" target="_blank">
+                            <i class="fab fa-whatsapp whatsapp-icon"></i> WhatsApp: 08069423078
+                        </a></li>
+                        <li><i class="fas fa-phone"></i> Phone: +234 901 459 6269</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Address: 21 Blantyre Street, off Ademola Adetokunbo, Wuse 2, Abuja, Nigeria</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                &copy; 2025 Linos E' Security. All rights reserved. | Premium Security Systems Nigeria
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu').addEventListener('click', function() {
+            document.querySelector('nav').classList.toggle('active');
+        });
+        
+        // Search functionality simulation
+        const searchInput = document.querySelector('.search-input');
+        const searchResults = document.querySelector('.search-results');
+        const queryText = document.getElementById('query-text');
+        const resultsGrid = document.querySelector('.results-grid');
+        const suggestionTags = document.querySelectorAll('.suggestion-tag');
+        
+        // Sample product data
+        const products = [
+            {
+                id: 1,
+                name: "Solar-Powered CCTV System",
+                category: "Solar-Powered Systems",
+                price: "₦185,000",
+                features: ["24/7 Solar Power", "Night Vision", "Remote Access", "Weather Resistant"],
+                description: "Advanced solar-powered surveillance system with high-definition cameras and remote monitoring capabilities."
+            },
+            {
+                id: 2,
+                name: "Biometric Access Control",
+                category: "Business Security",
+                price: "₦120,000",
+                features: ["Fingerprint Recognition", "Multi-User Support", "Access Logs", "Emergency Override"],
+                description: "Secure biometric access control system for businesses with detailed access logging."
+            },
+            {
+                id: 3,
+                name: "Smart Home Security Kit",
+                category: "Smart Home Security",
+                price: "₦95,000",
+                features: ["Wireless Cameras", "Smart Locks", "Mobile App", "24/7 Monitoring"],
+                description: "Complete smart home security solution with wireless cameras and smart lock integration."
+            }
+        ];
+        
+        // Show search results when typing
+        searchInput.addEventListener('input', function() {
+            if (this.value.length > 2) {
+                searchResults.style.display = 'block';
+                queryText.textContent = this.value;
+                displaySearchResults(this.value);
+            } else {
+                searchResults.style.display = 'none';
+            }
+        });
+        
+        // Suggestion tags functionality
+        suggestionTags.forEach(tag => {
+            tag.addEventListener('click', function() {
+                searchInput.value = this.textContent;
+                searchResults.style.display = 'block';
+                queryText.textContent = this.textContent;
+                displaySearchResults(this.textContent);
+            });
+        });
+        
+        // Display search results
+        function displaySearchResults(query) {
+            resultsGrid.innerHTML = '';
+            
+            const filteredProducts = products.filter(product => 
+                product.name.toLowerCase().includes(query.toLowerCase()) || 
+                product.category.toLowerCase().includes(query.toLowerCase()) ||
+                product.description.toLowerCase().includes(query.toLowerCase())
+            );
+            
+            if (filteredProducts.length === 0) {
+                resultsGrid.innerHTML = '<p>No products found. Try a different search term.</p>';
+                return;
+            }
+            
+            filteredProducts.forEach(product => {
+                const productCard = document.createElement('div');
+                productCard.className = 'product-card';
+                
+                productCard.innerHTML = `
+                    <div class="product-image">
+                        <i class="fas fa-${product.category === 'Solar-Powered Systems' ? 'solar-panel' : product.category === 'Business Security' ? 'fingerprint' : 'home'}"></i>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">${product.category}</div>
+                        <h3 class="product-title">${product.name}</h3>
+                        <ul class="product-features">
+                            ${product.features.map(feature => `<li>${feature}</li>`).join('')}
+                        </ul>
+                        <div class="product-price">${product.price}</div>
+                        <div class="product-actions">
+                            <a href="#" class="btn btn-primary">Request Quote</a>
+                            <a href="#" class="btn btn-outline">Learn More</a>
+                        </div>
+                    </div>
+                `;
+                
+                resultsGrid.appendChild(productCard);
+            });
+        }
+        
+        // FAQ functionality
+        const faqQuestions = document.querySelectorAll('.faq-question');
+        
+        faqQuestions.forEach(question => {
+            question.addEventListener('click', function() {
+                const answer = this.nextElementSibling;
+                const isActive = answer.classList.contains('active');
+                
+                // Close all answers
+                document.querySelectorAll('.faq-answer').forEach(ans => {
+                    ans.classList.remove('active');
+                });
+                
+                // Toggle current answer if it wasn't active
+                if (!isActive) {
+                    answer.classList.add('active');
+                }
+            });
+        });
+        
+        // Simulate initial search for demonstration
+        setTimeout(() => {
+            searchInput.value = "solar security";
+            searchResults.style.display = 'block';
+            queryText.textContent = "solar security";
+            displaySearchResults("solar");
+        }, 1000);
+    </script>
+</body>
+</html>
